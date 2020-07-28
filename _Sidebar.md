@@ -1,4 +1,4 @@
-outline of Goddess-in-Kotatsu.
+# Outline of Goddess-in-Kotatsu.
 
 - 《被炉里的女神-射击吧小鞠酱》gal化
     - 原作主角人名&设定
